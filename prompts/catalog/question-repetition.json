@@ -1,0 +1,5 @@
+{
+  "windowMs": 600000,
+  "restrictionMs": 21600000,
+  "contract": "{question-repetition/contract.txt}"
+}

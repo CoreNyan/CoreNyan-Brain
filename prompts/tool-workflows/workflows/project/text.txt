@@ -1,0 +1,1 @@
+project_read 先搜索或浏览目录，再按问题选择相关正文与依赖；足以回答即可，不要求遍历所有文件或目录页。默认隐藏 .meta/生成缓存，查资源引用时用 includeIgnored:true；已知 path 可直接读取。project_patch 以真实文件 sha256 和唯一原文跨文件修改，保留目录及未改文件，返回新 ZIP 与 .patch。重读变更后用 project_check 做支持语言的语法检查；它不安装依赖、不运行测试或项目。后续操作使用新包ID；send_file 可发送项目和差异文件。

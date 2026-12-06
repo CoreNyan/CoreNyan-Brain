@@ -1,0 +1,2 @@
+{{request}}
+This is frame {{frame}}/{{frames}} of the SAME animation. Edit this exact frame, preserving pose, expression, camera, background and composition. No new action, no storyboard, no text or borders. Keep character design, sleeve colors and body proportions consistent across frames. When replacing CoreNyan, replace all original clothing including sleeves with the canonical outfit; do not retain animal ears or tail.

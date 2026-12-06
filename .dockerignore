@@ -1,0 +1,44 @@
+node_modules
+npm-debug.log
+app.log
+*.bak
+artifacts
+
+validation/
+tests/
+backups/
+*.bak*
+*.pem
+*.key
+
+# Runtime/private state and local-only verification
+node_modules/
+tests/
+validation/
+*.bak*
+*.log
+logs/
+.tool-requests/
+.state-requests/
+.account-client.json
+workspace/
+
+# CHAT private runtime data
+data/chat.sqlite*
+data/channels-inbox.sqlite*
+data/platform-inbox.sqlite*
+.chat-requests/
+workspace/attachments/
+
+# Supplied by the runtime bind mount, never baked into an image.
+model-presets/
+
+# Brain-owned event reflections are mutable runtime data.
+data/recent-thoughts.json
+data/recent-thoughts.json.*.tmp
+
+# Private API request/response diagnostics
+data/api-records/
+
+# Private diary projections; authoritative entries live in chat.sqlite.
+data/private-diaries/

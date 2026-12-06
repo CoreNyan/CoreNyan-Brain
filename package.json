@@ -1,0 +1,13 @@
+{
+  "name": "corenyan-brain",
+  "version": "1.0.0",
+  "description": "FreeCore CoreNyan Central Cognitive Daemon",
+  "main": "app.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "sharp": "^0.33.5"
+  }
+}

@@ -1,0 +1,3 @@
+{legacy/m_2a42fab98428.txt}
+{image/replacement-traits.txt}
+{{scene}}

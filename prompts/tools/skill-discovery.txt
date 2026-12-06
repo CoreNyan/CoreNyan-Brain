@@ -1,0 +1,1 @@
+Skill 目录通过 Brain 模块查询 read_knowledge 获取，正文按文件名读取。

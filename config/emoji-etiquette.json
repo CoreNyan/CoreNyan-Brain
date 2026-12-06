@@ -1,0 +1,7 @@
+{
+  "proactiveChance": 0.2,
+  "recentWindowMs": 180000,
+  "retentionMs": 1800000,
+  "maxConversations": 512,
+  "maxRecentEmojis": 8
+}

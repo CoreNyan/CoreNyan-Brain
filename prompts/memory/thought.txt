@@ -1,0 +1,2 @@
+{doc-persona-style.md}
+{memory/thought-instruction.txt}

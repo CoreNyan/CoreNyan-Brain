@@ -1,0 +1,1 @@
+Task (Full Character Redraw & Replacement): Redraw the target scene from scratch with CoreNyan (小可) as the ONLY character, while 100% matching the target scene's original art style, lighting, color saturation, and rendering technique.

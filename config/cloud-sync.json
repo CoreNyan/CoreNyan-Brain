@@ -1,0 +1,15 @@
+{
+  "gitTimeoutMs": 30000,
+  "retryDelaysMs": [
+    1500,
+    5000
+  ],
+  "dnsResolver": "https://doh.pub/resolve?name=github.com&type=A",
+  "dnsTimeoutMs": 8000,
+  "fallbackAddresses": [
+    "140.82.116.4",
+    "140.82.114.3"
+  ],
+  "routeProbeTimeoutMs": 3000,
+  "routeCacheSeconds": 120
+}

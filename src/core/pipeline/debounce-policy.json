@@ -1,0 +1,9 @@
+{
+  "groupQuietMs": 5000,
+  "addressedQuietMs": 4000,
+  "burstQuietMs": 5000,
+  "privateQuietMs": 3500,
+  "imageQuietMs": 7500,
+  "maxBatchWaitMs": 15000,
+  "recentBurstMs": 12000
+}

@@ -1,0 +1,1 @@
+Image 1 is the user-selected source/reference image. Use its actual subject and the requested changes; do not substitute CoreNyan unless requested.

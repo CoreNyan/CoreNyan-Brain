@@ -1,0 +1,1 @@
+rewind/search_history/search_chat 读取历史，倒带不撤销或重做操作。search_memory/read_memory 查询记忆，record_memory 记录事实。read_knowledge(fileName,offset,limit) 读取 Skill，write_knowledge/append_knowledge 写入允许修改的知识文档。record_thought 记录已发生事件，内容会展示在随记中。resume_task 恢复检查点，沿用已确认结果，不重放未知写入。

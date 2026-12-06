@@ -1,0 +1,20 @@
+{
+  "enabled": true,
+  "timezone": "Asia/Shanghai",
+  "tickMs": 15000,
+  "lifeMinMinutes": 45,
+  "lifeMaxMinutes": 120,
+  "awakeDayDrain": 0.1,
+  "awakeNightDrain": 0.6,
+  "sleepNightRestore": 0.17,
+  "sleepDayRestore": 0.35,
+  "nightSleepHours": 7.5,
+  "morningWakeHour": 9,
+  "restedCheckHours": 6,
+  "dayNapMinutes": 30,
+  "moodIntervalMinutes": 10,
+  "moodEventLimit": 2,
+  "moodHourlyLimit": 5,
+  "moodDailyLimit": 12,
+  "meals": [[6,10,"breakfast"],[11,14,"lunch"],[17,20,"dinner"],[21,24,"supper"]]
+}

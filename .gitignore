@@ -1,0 +1,84 @@
+node_modules/
+logs/
+*.log
+*.bak
+*.bak2
+temp_inspect.jpg
+images/temp_inspect.jpg
+tests/
+docs/
+scripts/
+artifacts/
+src/chat_history.db
+
+# Private HeyBox approval state and durable delayed actions
+data/heybox-workflow.json*
+
+# Atomic relationship-store transactions (never commit runtime locks/temp files)
+affections.json.*.tmp
+affections.json.lock
+
+# Private per-player relationship records and migration staging
+/affections/
+/.affections.staging-*/
+
+# Observed QQ moderation state (contains private stable identifiers)
+moderation-state.json
+moderation-state.json.*.tmp
+
+.office-client.json
+.agent-runtime/
+
+# Local-only validation and private deployment artifacts
+validation/
+backups/
+playwright-report/
+test-results/
+*.pem
+*.key
+.env*
+
+# Runtime/private state and local-only verification
+node_modules/
+tests/
+validation/
+*.bak*
+*.log
+logs/
+.tool-requests/
+.state-requests/
+.account-client.json
+workspace/
+
+# Private campus bindings and notification reservations
+data/sit-bindings.json
+
+# CHAT private runtime data
+data/chat.sqlite*
+data/channels-inbox.sqlite*
+data/platform-inbox.sqlite*
+.chat-requests/
+workspace/attachments/
+
+# Model presets contain provider credentials; distribute templates separately.
+/model-presets/
+
+# Brain-owned event reflections are mutable runtime data.
+data/recent-thoughts.json
+data/recent-thoughts.json.*.tmp
+
+# Private API request/response diagnostics
+data/api-records/
+
+# Private diary projections; authoritative entries live in chat.sqlite.
+data/private-diaries/
+
+# Runtime & private state
+config.json
+.sync-state.json
+*.db
+*.sqlite
+*.sqlite3
+life_state.json
+memory-vault/
+skills/

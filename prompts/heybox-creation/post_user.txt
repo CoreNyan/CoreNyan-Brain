@@ -1,0 +1,10 @@
+【用户要求】
+{prompt}
+
+【可用于叙事的可信公开见闻】
+{memories}
+
+【相关技能材料】
+{skills}
+
+【输出契约】只输出 JSON：{"title":string,"content":string,"tags":string[],"communities":string[],"images":string[]}。标题与正文应完整、适合小黑盒长文阅读；tags、communities、images只能取可信白名单中的精确值。默认tags=[]、communities=["Minecraft"]、images=[]，不得按文章主题自造标签、分区或图片路径。

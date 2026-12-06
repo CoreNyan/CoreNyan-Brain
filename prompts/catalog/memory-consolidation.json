@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "timeoutMs": 45000,
+  "maxTokens": 3200,
+  "instruction": "{memory/instruction.txt}",
+  "skillInstruction": "{memory/skill.txt}",
+  "batchInstruction": "{memory/extract.txt}",
+  "mergeInstruction": "{memory/merge-instruction.txt}",
+  "formatInstruction": "{memory/json-repair.txt}"
+}

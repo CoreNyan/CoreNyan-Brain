@@ -1,0 +1,320 @@
+{
+  "overview": "{tool-workflows/overview.txt}",
+  "modules": {
+    "delivery": {
+      "title": "消息与表情",
+      "description": "当前会话及跨平台/窗口的消息、表情包与文件发送。要求发到 Telegram 群或 CHAT 窗口时，查询本模块的目标列表和跨渠道发送工具，在当前会话回复不算送达。表情包按语境、文件名选择，避开近期重复，不要求每轮发送。",
+      "tools": [
+        "send_message",
+        "send_emoji",
+        "list_emojis",
+        "send_file",
+        "send_channel_message",
+        "list_message_targets"
+      ]
+    },
+    "files": {
+      "title": "文件与文档",
+      "description": "附件与历史文件、Office、PDF、压缩包、视频画面与音轨阅读、批量处理；看视频可查询 video-watch.md Skill",
+      "tools": [
+        "document_read",
+        "document_create",
+        "document_edit",
+        "document_export",
+        "attachment_read",
+        "attachments_read",
+        "attachments_process",
+        "attachment_history",
+        "attachment_fetch",
+        "archive_read",
+        "archive_extract",
+        "archive_create",
+        "pdf_process",
+        "text_read",
+        "text_write",
+        "text_edit",
+        "video_probe",
+        "video_frames",
+        "audio_transcribe"
+      ]
+    },
+    "web": {
+      "title": "网页与搜索",
+      "description": "搜索公开资料、读取网页",
+      "tools": [
+        "web_search",
+        "search_web",
+        "web_fetch"
+      ]
+    },
+    "media": {
+      "title": "图像与媒体",
+      "description": "看图、生图、图片编辑、音视频与动图处理",
+      "tools": [
+        "describe_image",
+        "draw_image",
+        "image_resize",
+        "image_transform",
+        "media_info",
+        "media_transcode",
+        "generate_video",
+        "video_status",
+        "video_trim",
+        "video_concat",
+        "video_to_gif",
+        "gif_to_video",
+        "edit_animation",
+        "animation_status"
+      ]
+    },
+    "project": {
+      "title": "项目与代码",
+      "description": "项目查找、源码搜索、修改、差异与检查",
+      "tools": [
+        "project_list",
+        "file_glob",
+        "text_search",
+        "file_read",
+        "git_status",
+        "git_diff",
+        "project_read",
+        "project_patch",
+        "project_check"
+      ]
+    },
+    "brain": {
+      "title": "Brain",
+      "description": "记忆、Skill、历史、人物关系、随记、任务恢复，以及生活状态、睡觉/苏醒、进食和定时日程",
+      "owner": "brain"
+    },
+    "system": {
+      "title": "系统与服务",
+      "description": "主机、日志、服务状态与当前用户环境",
+      "tools": [
+        "log_query",
+        "service_status",
+        "system_info",
+        "system_exec",
+        "get_user_environment"
+      ]
+    },
+    "qq": {
+      "title": "QQ",
+      "description": "QQ 用户、群、成员资料与头像",
+      "owner": "qq"
+    },
+    "sit": {
+      "title": "SIT 校园服务",
+      "description": "校园电量查询",
+      "owner": "sit"
+    },
+    "freecore": {
+      "title": "FreeCore",
+      "description": "游戏服务器与玩家服务",
+      "owner": "freecore"
+    },
+    "heybox": {
+      "title": "小黑盒",
+      "description": "帖子、评论、游戏与用户资料",
+      "owner": "heybox"
+    },
+    "telegram": {
+      "title": "Telegram",
+      "description": "聊天与群组操作；查询工具了解当前会话的消息、文件和管理能力。",
+      "owner": "telegram"
+    },
+    "bilibili": {
+      "title": "bilibili",
+      "description": "搜索、视频取材、动态、评论、私信与直播互动；查询工具了解参数和可用操作。",
+      "owner": "bilibili"
+    }
+  },
+  "workflows": {
+    "office": {
+      "tools": [
+        "document_read",
+        "document_create",
+        "document_edit",
+        "document_export"
+      ],
+      "text": "{tool-workflows/workflows/office/text.txt}"
+    },
+    "attachments": {
+      "tools": [
+        "attachment_read",
+        "attachments_read",
+        "attachments_process",
+        "archive_extract",
+        "archive_create",
+        "archive_read",
+        "pdf_process"
+      ],
+      "text": "{tool-workflows/workflows/attachments/text.txt}"
+    },
+    "history-files": {
+      "tools": [
+        "attachment_history",
+        "attachment_fetch"
+      ],
+      "text": "attachment_history 查找历史附件，attachment_fetch(referenceId) 取回可处理的 fileId。nextBefore/nextOffset 为续查游标。CHAT 查询当前账号范围；QQ 群文件访问按成员身份校验；跨平台仅使用已验证关联。"
+    },
+    "text": {
+      "tools": [
+        "text_read",
+        "text_write",
+        "text_edit"
+      ],
+      "text": "text_read 的首参是附件ID；text_write(name,text) 返回新文件ID。text_edit 按匹配原文替换并产生新文件；发送文件使用 send_file。 长 HTML 可先 text_write 写含占位标记的骨架，再 text_edit 分块替换，每步使用新文件ID；不要一次输出整个长文件。"
+    },
+    "delivery": {
+      "tools": [
+        "send_message",
+        "send_channel_message",
+        "send_file",
+        "list_message_targets"
+      ],
+      "text": "{tool-workflows/workflows/delivery/text.txt}"
+    },
+    "emoji": {
+      "tools": [
+        "send_emoji",
+        "list_emojis"
+      ],
+      "text": "list_emojis 查询 Brain images/emoji 里的真实文件名；按文件名含义选择，send_emoji(name) 发送。同类可能有多张，由你选择不同图片；recentlyUsed=true 不可重复，也不要总选同一种。各支持图片的聊天渠道共用，GIF 保留动画。"
+    },
+    "web": {
+      "tools": [
+        "web_search",
+        "search_web",
+        "web_fetch"
+      ],
+      "text": "web_search/search_web 查询公开资料；web_fetch(url) 读取完整公开网址。返回标题、正文、链接和来源；github-public-api 只代表 API 字段，WEB_DYNAMIC_CONTENT 表示未取得动态正文。后续链接使用实际返回地址；搜索摘要与正文覆盖范围不同。"
+    },
+    "image": {
+      "tools": [
+        "draw_image",
+        "describe_image",
+        "image_transform",
+        "image_resize"
+      ],
+      "text": "draw_image(prompt,mode,reference,{send:false}) 只生成素材，返回 file.id/imageFileId；默认会发送。self 模式使用现行小可形象参考。生成素材可交给 describe_image、image_transform 或文档的 imageFileId；复用已有成功素材。静态图处理使用真实附件ID。"
+    },
+    "animation": {
+      "tools": [
+        "edit_animation",
+        "animation_status",
+        "generate_video",
+        "video_status",
+        "video_to_gif",
+        "gif_to_video"
+      ],
+      "text": "{tool-workflows/workflows/animation/text.txt}"
+    },
+    "media": {
+      "tools": [
+        "media_info",
+        "media_transcode",
+        "video_trim",
+        "video_concat"
+      ],
+      "text": "音视频工具使用附件ID；media_info 返回元数据，不能代替转写或内容识别。media_transcode、video_trim、video_concat 生成新文件，参数与大小/时长限制以工具契约为准。"
+    },
+    "project": {
+      "tools": [
+        "project_read",
+        "project_patch",
+        "project_check"
+      ],
+      "text": "{tool-workflows/workflows/project/text.txt}"
+    },
+    "brain": {
+      "tools": [
+        "resume_task",
+        "rewind",
+        "search_history",
+        "search_chat",
+        "search_memory",
+        "read_memory",
+        "record_memory",
+        "record_thought",
+        "read_knowledge",
+        "write_knowledge",
+        "append_knowledge",
+        "who_is",
+        "search_member"
+      ],
+      "text": "{tool-workflows/workflows/brain/text.txt}"
+    },
+    "heartbeat": {
+      "tools": [
+        "heartbeat_state",
+        "eat_pudding",
+        "schedule_task",
+        "list_scheduled_tasks",
+        "cancel_scheduled_task"
+      ],
+      "text": "{tool-workflows/workflows/heartbeat/text.txt}"
+    },
+    "telegram": {
+      "tools": [
+        "telegram_status",
+        "telegram_get_chat",
+        "telegram_get_member",
+        "telegram_edit_message",
+        "telegram_delete_message",
+        "telegram_pin_message",
+        "telegram_unpin_message",
+        "telegram_set_reaction"
+      ],
+      "text": "{tool-workflows/telegram.txt}"
+    },
+    "bilibili": {
+      "tools": [
+        "bili_status",
+        "bili_traffic_status",
+        "bili_search",
+        "bili_feed",
+        "bili_get_user",
+        "bili_get_video",
+        "bili_get_subtitles",
+        "bili_get_cover",
+        "bili_get_comments",
+        "bili_get_comment_thread",
+        "bili_check_comment",
+        "bili_get_dynamic",
+        "bili_check_mention",
+        "bili_get_notifications",
+        "bili_get_private_messages",
+        "bili_get_live_messages",
+        "bili_get_favorites",
+        "bili_check_favorite",
+        "bili_watch_video",
+        "bili_video_evidence",
+        "bili_task_status",
+        "bili_cancel_task",
+        "bili_post_comment",
+        "bili_delete_comment",
+        "bili_post_dynamic",
+        "bili_edit_dynamic",
+        "bili_delete_dynamic",
+        "bili_send_private_message",
+        "bili_add_favorite",
+        "bili_send_live_message",
+        "bili_subscribe",
+        "bili_list_subscriptions",
+        "bili_unsubscribe",
+        "bili_download_video"
+      ],
+      "text": "{tool-workflows/bilibili.txt}"
+    },
+    "video-reading": {
+      "tools": [
+        "video_probe",
+        "video_frames",
+        "audio_transcribe",
+        "bili_download_video"
+      ],
+      "text": "{tool-workflows/video-reading.txt}"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "baseline": "{emoji-etiquette/baseline.txt}",
+  "recent": "本会话在 {seconds} 秒前为一次表情发送准备过图片（准备不等于送达）。距离上次还不到 {minutes} 分钟，这轮应尽量只用文字；除非用户明确要求新的表情或有很必要的表达理由，否则不要调用 send_emoji。结果未知时不能重发。",
+  "older": "本会话上次准备表情图片距今约 {seconds} 秒。是否发送仍看当前内容，不需要补发或凑频率。",
+  "variety": "本会话近期已准备过的表情文件：{names}。准备不等于确认送达；不要再次发送这些图片。list_emojis 的 recentlyUsed=true 表示近期使用过，请自主选择其它合适图片，也不要总围绕同一种表情；没有合适的新图就用文字。不得因未知送达结果而换图补发。",
+  "selection": "{emoji-etiquette/selection.txt}"
+}

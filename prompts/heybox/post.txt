@@ -1,0 +1,8 @@
+{heybox-creation/post_system.txt}
+
+{heybox-creation/persona_context_label.txt}
+{{persona}}
+
+{heybox-creation/safety_system.txt}
+
+{heybox-creation/selection_system.txt}{{scenario}}

@@ -1,0 +1,43 @@
+{
+  "newProfileImpression": "刚认识的新朋友",
+  "observations": {
+    "help": "聊得挺投机",
+    "gratitude": "会表达感谢",
+    "rejection": "明确希望减少打扰，尊重其边界",
+    "insult": "本次发言有明显攻击性，暂时保持距离",
+    "reconcile": "主动恢复交流，尊重其新的交流意愿"
+  },
+  "harassment": {
+    "impression": "近期持续重复点名或直接辱骂，缺少实质交流内容；保持距离，不予理会",
+    "disinterestImpression": "近期反复点名让我猜、戏耍或重复缺少交流价值的话题，兴趣下降，减少陪聊；不等同恶意，仅按本次行为保持距离",
+    "replySource": "由小可当前人设LLM按关系边界意图动态生成，无固定台词或失败兜底话术"
+  },
+  "patterns": {
+    "gratitude": "谢谢|多谢|辛苦了|感谢|\\bthanks?\\b|thank you",
+    "rejection": "(?:你|小可|小可你)(?:真的?|很|好|太)烦|别再烦|别烦我|别来烦|别打扰|不要打扰|别再叫我|不要再叫我|别叫我|别再回复|不要回复|别回我|不想理你|懒得理你|不理你了|闭嘴|\\bstop (?:bothering|messaging|talking to) me\\b|\\bleave me alone\\b|\\bdo not disturb\\b",
+    "insult": "傻逼|傻批|智障|废物|滚开|\\bfuck you\\b|\\bidiot\\b",
+    "reconcile": "对不起|抱歉|刚才开玩笑|回来吧|可以继续聊|继续聊吧|小可出来|小可回来|\\bsorry\\b|\\bcome back\\b|\\blet'?s talk again\\b",
+    "explicitIgnore": "不想理你|懒得理你|不理你了|\\bignoring you\\b",
+    "teasing": "逗你的|逗你玩|骗你的|开玩笑的|\\bjust kidding\\b",
+    "hostileTeasing": "(?:又|再|一直|反复)(?:在)?(?:骗你|耍你|逗你|戏弄你)|(?:骗你|耍你|戏弄你)(?:玩|的|呢|啊)|\\b(?:fooled you again|messing with you again)\\b",
+    "question": "[？?]",
+    "playful": "哈哈|嘿嘿|笑死|\\blol\\b|\\bhaha\\b"
+  },
+  "limits": {
+    "scoreMin": -10,
+    "scoreMax": 20,
+    "ordinaryPerTurn": 0.2,
+    "rejectionPerTurn": 0.8,
+    "ordinaryTenMinutes": 1,
+    "ordinaryDaily": 3,
+    "rejectionTenMinutes": 1.6,
+    "rejectionDaily": 4,
+    "globalDaily": 5,
+    "minimumDelta": 0.01,
+    "evidenceHalfLifeDays": 7,
+    "evidenceRetentionDays": 30,
+    "recentEvidenceCount": 128,
+    "pendingOutgoingCount": 32,
+    "habitCount": 32
+  }
+}

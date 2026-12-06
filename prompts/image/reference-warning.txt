@@ -1,0 +1,1 @@
+3. CRITICAL WARNING: Image 2 is ONLY a character design reference for CoreNyan's appearance — DO NOT copy Image 2's white background, multi-view layout, or flat reference style! The final output MUST look like Image 1 with the character seamlessly replaced by CoreNyan in Image 1's exact aspect ratio, art style, and facing direction!

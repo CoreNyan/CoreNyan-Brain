@@ -1,0 +1,1 @@
+send_message("文本") 回复当前会话，send_file("文件ID") 发送已有文件。跨渠道先用 list_message_targets("telegram|chat","名称关键词") 查询可投递会话，再用 send_channel_message("平台","会话名称或查询返回的target","文本")。群名可直接解析，不要求用户手填 chat_id；重名时问清是哪一个。发到 CHAT 未指定窗口时用 self，表示最近使用的 CHAT 窗口；指定 T4 等名称则发到那个窗口。不要用当前会话回复代替跨渠道投递，也不要把要求私发的消息改发群。QQ self 沿用原有可信地址。只按工具回执判断成功，unknown 不重发。

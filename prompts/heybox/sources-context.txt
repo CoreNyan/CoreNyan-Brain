@@ -1,0 +1,6 @@
+
+
+{{memoryLabel}}
+{{memories}}
+{{skillLabel}}
+{{skills}}

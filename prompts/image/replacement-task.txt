@@ -1,0 +1,1 @@
+TASK: In-place Character Replacement on Image 1 (Target Meme/Scene) using Image 2 (CoreNyan Character Sheet).

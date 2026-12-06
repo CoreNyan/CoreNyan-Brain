@@ -1,0 +1,8 @@
+{
+  "endpoint": "WorkBuddy 图像预设请填写完整的 /v1/images/generations 或 /v1/images/edits 端点。",
+  "referenceRequired": "这个预设用于改图，需要先提供参考图片。",
+  "referenceUnsupported": "这个预设只支持文字生图；当前任务带有参考图片，需要使用改图预设。",
+  "resultUnavailable": "接口已返回，但没有取得有效图片；小可没有再次提交生成请求。",
+  "unknown": "图片请求中断，无法确认上游是否已生成；小可没有自动重复提交，请先检查媒体任务记录。",
+  "noCompatibleModel": "当前启用的生图预设里没有适合这次任务的模型。带参考图需配置改图模型，无参考图需配置文生图模型；小可不会丢掉参考图继续生成。"
+}

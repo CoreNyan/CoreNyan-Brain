@@ -1,0 +1,3 @@
+{{request}}
+角色外观以所附参考为准：{{appearance}}
+Create a single animated scene, not a character sheet or slideshow. Preserve the referenced character identity.

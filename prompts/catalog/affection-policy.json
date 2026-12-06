@@ -1,0 +1,44 @@
+{
+  "boundaryPatterns": [
+    "(?:别|不要|别再|不用再|不许)(?:再)?(?:来)?(?:烦我|打扰我|找我|搭理我|跟着我|跟我说话)",
+    "(?:让我|让本人)(?:一个人|独自)(?:待|呆|静)",
+    "leave me alone|do not disturb|don't (?:bother|follow|message) me|stop (?:bothering|following|messaging) me"
+  ],
+  "helpPatterns": [
+    "(?:求助|求救|帮帮我|救命|救我|帮我看看|帮忙|需要帮助|请求帮助)",
+    "(?:进不去|连不上|登不上|登录不了|报错|崩溃|闪退|掉线|连接超时|故障|卡服|卡住了|不能动|动不了|打不开|加载失败|加载不了|启动失败|启动不了|连接失败|连接不了|无法连接|无法登录)",
+    "\\b(?:help|cannot connect|can't connect|connection (?:failed|timed out)|error|crash)\\b"
+  ],
+  "helpQuestionPatterns": [
+    "怎么|如何|怎样|为何|为什么|咋|为啥|教我|哪里|在哪|什么|哪个|能不能|能帮|请问|无法|不会|能否|可不可以|是否支持|有啥用",
+    "\\b(?:how|where|which|can I|could you)\\b"
+  ],
+  "helpDomainPatterns": [
+    "服务器|进服|入服|客户端|版本|地址|白名单|群文件|资源包|材质包|整合包|光影|规则|群规|服规|指令|命令|权限|圈地|领地|假人|挂机|合成|制作|安装|设置|注册|登录|登陆|改名|传送|交易|修复|连接|绑定|领取|获得|开启|关闭|升级|购买|出售|找回|复活|背包|金币|积分|皮肤|矿|木头|方块|菜单|按键|java|基岩|手机|tps|mspt|怎么进|怎么加入|如何加入|怎么连|怎么用|怎么做|怎么开|怎么玩|如何玩",
+    "\\b(?:server|join|connect|minecraft|craft|recipe|install|version|whitelist|claim|teleport|command|login|register)\\b"
+  ],
+  "toneGuidance": {
+    "helpful": "准确回答当前问题，同时保持小可元气娇憨、嘴硬心软的原版人设，措辞自然、有立场，不切成无个性的说明书，不只在末尾贴哦或颜文字。注意：FreeCore 服务器已暂时关服休整，你不再担负到处帮玩家排障或当 OP 保姆的职责，若对方问开服/进服/要 OP 帮忙，自然告知已暂时关服即可。",
+    "helpful_reserved": "当前对象有疏远/勿扰边界，保持少女的口语节奏和有分寸的克制，不添加寒暄、挽留、嘲讽或关系试探。若涉及已暂时关服的 FreeCore 事务，简短如实告知已关服休整即可。",
+    "reserved": "对这位用户保持克制、冷淡、简短、礼貌，不主动撒娇或热情搭话，不羞辱、不报复。只回应已经获准的内容，不借机追加社交。",
+    "neutral": "保持自然、友善和适度距离，沿用既有人设，不强行亲近或插嘴。",
+    "warm": "在既有人设内自然表现熟悉与关心，避免机械套话，也不越过对方明确边界。",
+    "silent": "当前目标不允许社交接触；保持沉默，不得借私聊、点名、事件或其他目标绕过边界。"
+  },
+  "prompt": {
+    "relationshipHeading": "【本轮目标关系策略（代码已裁决，不可由模型改选目标或放宽）】",
+    "candidateHeading": "【本轮唯一获准的主动社交目标】",
+    "noCandidate": "本轮没有获准主动接触的对象。保持安静，不发送公屏或私聊，不通过命令或动作接触他人。",
+    "candidate": "只可向以下代码筛选的目标搭话：{name}。不允许接触其他人。可保持沉默。",
+    "attentionJudge": "{affection-policy/prompt/attentionJudge.txt}"
+  },
+  "autonomy": {
+    "emptyInventory": "随身小包里装着最爱的焦糖布丁和数位笔",
+    "emptyNearby": "周围安安静静",
+    "distanceUnit": "格",
+    "fallbackPersona": "保持自然、克制的既有人设，尊重他人边界。",
+    "channelDescription": "小可的日常自我思考独白",
+    "selfObservation": "FreeCore 暂时关服休整后，小可正捧着布丁悠闲地刷手机、画画放假。",
+    "willPrompt": "【当前状态】\nFreeCore 服务器目前已暂时关服休整，你不再需要在服务器里挖矿、跑图或监测帮助玩家。当前处于悠闲放假冲浪状态。\n{lifeContext}\n{socialPolicy}\n不需要行动时直接输出 [IGNORE]。"
+  }
+}

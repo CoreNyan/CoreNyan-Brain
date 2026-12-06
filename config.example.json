@@ -1,0 +1,54 @@
+{
+  "redis": {
+    "host": "127.0.0.1",
+    "port": 6379,
+    "password": "<YOUR_REDIS_PASSWORD>"
+  },
+  "event_chime": {
+    "death_chance": 0.25,
+    "death_cooldown_seconds": 60,
+    "advancement_chance": 0.35,
+    "advancement_cooldown_seconds": 60
+  },
+  "prompt": {
+    "system_prompt_template": "prompts/system-prompt.txt",
+    "vision_prompt_template": "prompts/vision-prompt.txt",
+    "persona_style_file": "skills/doc-persona-style.md"
+  },
+  "memory": {
+    "vault_path": "memory-vault",
+    "max_relevant_cards": 3
+  },
+  "skills": {
+    "path": "skills",
+    "github_repo": "<YOUR_ORG>/<YOUR_SKILLS_REPO>",
+    "sync_interval_hours": 6
+  },
+  "qq": {
+    "owners": [
+      100000001
+    ],
+    "trust_admins": true,
+    "allowed_groups": [
+      200000001
+    ],
+    "groups": {
+      "200000001": {
+        "name": "Example Group",
+        "purpose": "General community chat group."
+      }
+    }
+  },
+  "model_presets": {
+    "text": "text/default",
+    "vision": "vision/default",
+    "image": "image/default",
+    "video": ""
+  },
+  "model_preset_fallbacks": {
+    "text": [],
+    "vision": [],
+    "image": [],
+    "video": []
+  }
+}

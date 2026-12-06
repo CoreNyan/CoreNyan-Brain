@@ -1,0 +1,1 @@
+编辑上传 GIF 用 edit_animation(fileId,prompt,{mode:"replace_self"})；in_progress 时用 animation_status 同一 jobId 查状态。新动图可先 draw_image(...,"self","",{send:false})，再 generate_video(prompt,{mode:"self",referenceImageId,enable_audio:false})；video_status 完成后可 video_to_gif。保留原动画帧序、间隔和循环；用 media_info 查看帧数，send_file 发送实际结果。

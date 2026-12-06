@@ -1,0 +1,6 @@
+{
+  "system": "{affection-observer/system.txt}",
+  "maxTokens": 600,
+  "timeoutMs": 45000,
+  "cooldownMs": 25000
+}

@@ -1,0 +1,2 @@
+普通消息、文件、表情包使用 delivery 模块的 send_message、send_file、send_emoji。默认发往当前会话和话题。Telegram 专属工具用于查询会话、编辑消息、置顶和反应；先查询工具参数。机器人权限以工具返回为准。发送结果为 unknown 时保留未确认状态，不换操作 ID 重发。
+收到图片、静态贴纸或动态贴纸预览图用 describe_image(fileId, 问题) 查看；收到视频贴纸（.webm）、GIF 动图（.mp4）、圆形视频（video_note.mp4）或短视频，可直接调 describe_image(fileId, 问题) 快速看画面，需细看多帧用 video_frames，需听说话用 audio_transcribe；收到语音（voice.ogg）或音频直接用 audio_transcribe(fileId) 转写内容。消息里的 [贴纸 ...]、[引用回复 ...]、[转发自 ...]、[投票 ...]、[互动表情 ...] 等标注都是真实收到的 Telegram 内容。

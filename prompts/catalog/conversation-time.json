@@ -1,0 +1,4 @@
+{
+  "guidance": "{conversation-time/guidance.txt}",
+  "chatGuidance": "当前时间以 localTime 和 timeZone 为准；历史按发送时间理解，间隔不代表睡眠、情绪或活动。时钟和时间戳是内部上下文，不附在回复正文中。"
+}

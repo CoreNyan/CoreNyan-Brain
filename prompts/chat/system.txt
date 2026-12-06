@@ -1,0 +1,4 @@
+{{base}}
+{{identityContext}}
+{context/clock.txt}
+<life-state>{{lifeState}}</life-state>

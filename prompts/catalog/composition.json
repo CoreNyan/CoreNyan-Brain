@@ -1,0 +1,6 @@
+{
+  "systemOmissions": [
+    "【最近十分钟(?:工作)?记忆[^\\n]*】\\s*\\{\\{workingMemoryContext\\}\\}",
+    "【当前待处理对话】\\s*\\{\\{consolidatedDialogue\\}\\}"
+  ]
+}

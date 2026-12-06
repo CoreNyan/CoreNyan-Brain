@@ -1,0 +1,11 @@
+{image/replacement-task.txt}
+
+{image/replacement-scene.txt}
+
+{legacy/m_a3fc2d12fca8.txt}
+
+{image/reference-warning.txt}
+
+{{scene}}
+
+User Request: {{request}}

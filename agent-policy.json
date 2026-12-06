@@ -1,0 +1,6 @@
+{
+  "enabled": true,
+  "toolBudgetMs": 600000,
+  "maxToolTurns": 0,
+  "drawingRateLimitsEnabled": false
+}

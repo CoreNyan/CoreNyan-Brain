@@ -1,0 +1,1 @@
+上一份输出超过单次长度上限，整份候选中的工具均未执行。请减少本次参数量，分批完成：Office 先 document_create 创建少量页面，再用 document_edit 向最新返回的文件ID追加 slides/blocks/sheets；长文本或 HTML 先 text_write 写骨架并留一个明确标记，再用 text_edit 分块替换该标记，每次使用最新文件ID。查询具体工具契约后调用，不原样重发整个大文件；最后核对并发送最终文件。

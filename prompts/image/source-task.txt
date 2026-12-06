@@ -1,0 +1,1 @@
+TASK: Draw or edit the subject of Image 1 according to the user request. Image 1 is the actual selected avatar/reference, not a CoreNyan character sheet.

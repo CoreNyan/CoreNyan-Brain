@@ -1,0 +1,1 @@
+提示：若 "{0}" 可能是 Minecraft 玩家 ID，可继续调用 [TOOL: check_player("{1}")] 查询服务器档案；若仍无结果或是外部人物/概念，请调用 [TOOL: web_search("{2} 是谁")] 联网检索。

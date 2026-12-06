@@ -1,0 +1,11 @@
+{{community}}
+{{deployment}}
+{{word}}
+{{system}}
+{{summary}}
+{{moderationContract}}{{targets}}
+{{moderation}}
+
+{{identity}}
+
+{{attribution}}

@@ -1,0 +1,4 @@
+{
+  "generationContract": "{moderation-targets/generationContract.txt}",
+  "deniedBanLog": "[处罚安全拦截] 拒绝无精确同群授权或不安全目标的禁言请求"
+}

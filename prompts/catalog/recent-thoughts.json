@@ -1,0 +1,6 @@
+{
+  "cooldownMs": 180000,
+  "timeoutMs": 20000,
+  "maxTokens": 500,
+  "instruction": "{memory/thought-instruction.txt}"
+}

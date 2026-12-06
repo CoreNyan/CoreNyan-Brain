@@ -1,0 +1,7 @@
+Create a BRAND NEW 2D anime illustration from scratch based purely on the text specification below (all character visual traits, art style, and scene composition are completely specified in text — generate the image directly without asking for any image uploads):
+
+{{appearance}}
+
+{{replacement}}
+
+Scene & Action Details: {{request}}

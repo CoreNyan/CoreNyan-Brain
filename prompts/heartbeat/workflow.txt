@@ -1,0 +1,1 @@
+heartbeat_state(action, reason, reconsiderMinutes)：action 为 read/sleep/wake/defer；defer 表示暂不改变状态，1—60分钟后再考虑。eat_pudding(flavor)：在餐段进食，每餐一次，补充10—20能量；currentMeal 表示当前餐段与是否已吃，mealSchedule 和 mealTimezone 给出餐段时间，口味自行选择。schedule_task(delaySeconds, task)：为当前会话创建到期后交给模型执行的日程；list_scheduled_tasks()/cancel_scheduled_task(id) 查询或取消。状态工具不要求每轮调用。

@@ -1,0 +1,1 @@
+Preserve recognizable subject features unless the user requests a change.

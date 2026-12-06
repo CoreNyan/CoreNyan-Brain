@@ -1,0 +1,475 @@
+m_0bf5a2215f35: "[LIFE] 收到实体生命事件: {0}"
+m_4df0dde7888a: 实体事件
+m_00e79a32f57c: "   CoreNyan 大脑已唤醒 (我叫小可！I am CoreNyan! >< !  )  "
+m_f7abdd229e4b: "[MEMORY] SQLite 持久化历史记忆库已挂载:"
+m_4fecd062a61a: "[MEMORY]ERROR_CHAT_HISTORY: 初始化数据库失败:"
+m_9d46caed83bb: "[MEMORY]ERROR_CHAT_HISTORY: 写入历史记录异常:"
+m_8c9ebecfc489: "[MEMORY]ERROR_CHAT_HISTORY: 读取历史记录异常:"
+m_e03dfdf74113: "[MEMORY]ERROR_CHAT_HISTORY: 批量加载频道异常:"
+m_0356969fabb2: 【倒带功能】：暂未查询到历史记录。
+m_e064661ff7fb: 【倒带回溯记录】：频道 [{0}] 暂无更早记录。
+m_e881b12deb59: 小可
+m_82b8ef5f5a58: 对方/上下文
+m_ddc44211ddd9: |-
+  【倒带回溯成功（已查阅前 {0} 轮历史上下文）】:
+  {1}
+m_81a4574d7fe4: "【倒带异常】: {0}"
+m_1aab47c5250c: 【检索记录】：请输入要检索的关键词或群友名字。
+m_030ba8c8975f: 【检索记录】：历史对话库中暂未找到包含 "{0}" 的任何聊天记录。
+m_584530d0c864: "{0}月{1}日 {2}:{3}"
+m_61a12cfda14a: 群友/玩家
+m_76e4de2b0f47: "[#{0} {1} 频道:{2}] {3}: {4}"
+m_35fc93606539: |-
+  【聊天记录检索成功（找到最近 {0} 条涉及 "{1}" 的发言）】:
+  {2}
+m_66e0465ec0a1: "【检索记录异常】: {0}"
+m_4d2d4edbf936: "[{0}] FreeCore 暂时关服休整啦，捧着布丁悠闲刷手机冲浪中，精神状态良好。"
+m_988d956b8463: "[LIFE] 成功载入小可生活记忆状态: 模式={0}, 体力={1}, 心情={2}"
+m_8d56c20b588d: "[LIFE] 读取状态文件异常，采用默认值:"
+m_3c0538268cc2: "[LIFE] 保存生活状态失败:"
+m_209a78813f09: "[控制台·心智指标] 心情变动: {0}{1} -> 当前心情: {2}/100 (原因: {3})"
+m_cbe7ab7b3c86: 在游戏里被突然攻击挨打了，感到受惊和恼火
+m_9caee361759f: 在游戏里不小心阵亡了，陷入沮丧与自闭
+m_21d0879cc671: 心态有点炸裂，先退游戏刷会儿群
+m_ce9a40ffbba2: 稀有物资[{0}]x{1}
+m_e7aa6d234189: 金属矿石[{0}]x{1}
+m_3a008b99abd3: 生活物资[{0}]x{1}
+m_8c65bc4e8442: "在服里真实收获了: {0}"
+m_5771d2ae7f46: 在游戏里收到了玩家的转账支持
+m_f4138f7b028d: "{0} (GAMING模式已禁用，自动转为SURFING冲浪水群模式)"
+m_eb4497a0a79f: "[控制台·生活状态跃迁] {0} -> {1}"
+m_7aab131cf5a9: "原因: {0}"
+m_8ad4e320c912: "当前指标: 体力={0}/100, 心情={1}/100"
+m_09589a18a2f2: "生活状态切换为 [{0}]: {1}"
+m_a081f24cd86f: 深更半夜必须去睡觉休息了
+m_eae25d5f5c2f: 精神抖擞醒来了，捧着布丁悠闲冲浪水群！
+m_5dd41abd19d3: GAMING模式已禁用，转为SURFING水群陪伴
+m_a5afd0884b01: 平静平和
+m_671b75766537: 非常开心，轻快得意，看什么都顺眼，容忍度极高
+m_45e9146b4831: 心情不错，略带元气和傲娇拌嘴
+m_fe68dbe5b36c: 一般正常，公事公办
+m_64a379689e74: 有些郁闷低气压，可能刚在游戏受挫或有些累，不想多废话
+m_598ff62c0955: 极度自闭烦躁，受委屈或遭重创，生闷气中
+m_e7834582081e: 精力充沛，动作利索
+m_7bee93aec1e3: 极度疲倦困乏，哈欠连天，只想躺平睡觉
+m_a549f5303d77: 略微犯困疲乏，懒得多动
+m_aaf8453aa694: "[ERROR] {0} (尝试 {1}/{2}) purpose={3} max_tokens={4}]:"
+m_dff37d8b2a5f: "[ERROR] purpose={0} model={1}; 仅按配置有界重试原请求，不切模型或改写内容。"
+m_e15dc8b78185: "[ERROR] {0} purpose={1} max_tokens={2} completion_tokens={3}
+  answer_chars={4} reasoning_chars={5}; 丢弃不完整结果，本配置不重复尝试。"
+m_fcfb42a91154: "[ERROR] purpose={0} 已达调用方总时限，不再发起后台重试。"
+m_8a832e75bcbb: "[ERROR]RETRY: purpose={0} status={1} code={2} rule={3}
+  retry={4}/{5} total_attempt={6}/{7} delay_ms={8}; 下一次{9} {10}
+  (max_tokens={11})。"
+m_651385b1180b: 重试相同模型
+m_3827094d1433: 切换模型
+m_a3e49afd2039: "[REDIS] 正在连接主干神经网络..."
+m_d2bc0c4e59b3: "[REDIS_PUB] 发信神经回路已激活！"
+m_a8183cb23c95: "[REDIS] onConnected 回调执行异常:"
+m_b420a49176a5: "[REDIS_PUB] 错误:"
+m_77bc7a14e214: "[REDIS_PUB] 断开连接，5秒后重试..."
+m_9997dd2a9ea1: "[REDIS_SUB] 正在监听全网中枢神经: QQ/MC/Tool/Life频道！"
+m_8d8dd3d5ed8a: "[REDIS_SUB] 错误:"
+m_7f917662fa1f: "[REDIS_SUB] 断开连接，5秒后重试..."
+m_13ff636f6b91: "[REDIS_SUB] 协议解析异常:"
+m_027151ae37d5: ；保留上一份有效配置
+m_000fe6dded9b: " 格式不正确"
+m_21f68ddae600: 预设 ID 使用相对路径（如 text/local），不得包含空段或上级目录
+m_164b89846da9: 预设版本或类型不正确
+m_76b9ad41d2c7: 预设名称需为 1–100 字符
+m_7bf0a9f8ceeb: 预设 settings 必须是对象
+m_9ceec0e6a8e6: 不支持的模型参数：
+m_9203cc80ec89: 请填写模型 ID
+m_0b074d2220b0: 请填写完整的 API 请求地址
+m_8722e2e73568: API 地址仅支持 HTTP(S)，凭据请放入 API Key
+m_f5ff2b508ef1: API Key 格式无效
+m_60d5db96549d: " 必须是文本"
+m_d1cb22f145fe: " 数值超出范围"
+m_20fa2df1bcb4: 备用预设最多 15 份
+m_53e01285f28a: 备用预设不能重复
+m_d007240333a9: 请仅使用 fallback_presets 数组，不要同时设置旧的 fallback_preset
+m_9b834cd75c59: enabled 必须是布尔值
+m_8cd3673864df: 生图模式只能为 auto、chat、images
+m_4c50c2186601: retry 必须是对象
+m_5a5dda027e49: 重试次数需为 0–20
+m_7f7294e66a4a: 重试策略参数无效
+m_d35b9e1ef68a: 预设文件过大
+m_712cea820788: 预设路径不能为符号链接
+m_9667bbc1d5bc: 预设目录不能为符号链接
+m_15f7bbf7b849: 配置文件类型或大小不正确
+m_449b16c8b8ba: 预设不存在：
+m_79eb116beb9b: "预设 "
+m_390e96775583: 备用预设存在循环引用：
+m_09653b3ff741: 备用预设类型必须一致：
+m_3472f269d2df: "备用路由最多包含 "
+m_2318315b4b73: " 份预设"
+m_a867f653051e: 备用预设属于类型调用配置，请在主预设旁设置，不可写入单个预设
+m_cd2e56fcd555: config.json 必须是对象
+m_7b761dadfdf0: model_presets 需包含 text、vision、image 引用
+m_42f89222e4df: 已启用预设，请在预设文件中编辑模型参数，勿在 config.json 重复定义
+m_cfb74aa33177: model_preset_fallbacks 必须按 text、vision、image 设置
+m_6943b86715e6: " 引用的预设类型不匹配"
+m_45d4e46a591d: " 备用预设必须为不超过 15 项的数组"
+m_827d7e393855: 主预设和备用预设不能重复
+m_b65370a10189: " 备用预设类型不匹配"
+m_fa6bbab53f99: 无法读取该预设
+m_3e036cef2cb2: 当前引用无法读取
+m_853162bc0acc: 预设已被其他窗口修改，请重新加载
+m_2fe275b2afc3: 预设内容不正确
+m_6bd4142d63f2: 使用中的预设不能修改类型
+m_942c3ccf4f40: config.json 已变化，请重新加载后选择
+m_584ade8ad2f6: 模型类型无效
+m_853ad17082ed: 预设已变化，请重新加载
+m_f50ead82d642: 预设正在使用或被其他预设备用引用，请先切换引用
+m_43c3a88b1da2: 请保留 model_presets 引用，在预设文件中修改模型参数
+m_628fb8b9896a: 请保留类型级 model_preset_fallbacks 配置；不启用备用时使用空数组
+m_9a0158b486f8: 预设
+m_efa5a617e067: 不能复制符号链接到预设目录
+m_979e3d4b1abb: 此文件被当前模型配置引用，请先切换预设
+m_688bfbb9c667: 缺少旧模型配置，无法自动迁移
+m_cea003e9865a: 当前文字模型
+m_2818ebb4e2b3: 当前视觉模型
+m_5fe57052b019: 当前生图模型
+m_180ce238e3d2: 默认预设已存在且内容不同
+m_c0e7d9f1ee0a: 模型配置读取失败
+m_e7c31937dbde: 玩家
+m_44a084bc7298: QQ私聊
+m_ffa9185aecef: QQ群聊
+m_510d7b3d8b59: Minecraft聊天
+m_936b7843bb1e: 自主思考事件
+m_e37d13e3d717: 收到
+m_e8b67408b3ae: 好的
+m_0f925e8dd9d1: 投喂布丁/食物梗玩笑
+m_a76c8fc7abd4: 刷表情符号起哄
+m_a9ff88b0c114: 调侃机器人/AI人设
+m_a0a2b37e27d5: 讨钱/要H币玩笑
+m_4a53a797adf4: 纯标点/无意义起哄
+m_86839076c101: 怎么圈地
+m_aa6a118e230c: 领地
+m_b7ccc61355c3: 这种奇奇怪怪或者死板无聊的东西本姑娘才不画呢，别拿本姑娘当免费画师使唤！(¬_¬)
+m_b188b4d33661: 哼，这种跟本姑娘、布丁还有咱们 FreeCore 毫无关系的东西，本姑娘才没兴趣动笔呢！要画也只画本姑娘自己、美味布丁或者服里的好玩日常~(¬_¬)
+m_6c46ce4824d6: 喂喂，你当本姑娘是全自动复印机啊？画画很费精力的好不好！才刚画完没多久又指使我，起码再等 {0} 分钟看本姑娘心情！(๑•́ ₃ •̀๑)
+m_b1a6d6fb4f4c: 哼！今天给你画的够多啦，非LynnH居然还想一直指挥本姑娘干活？手都酸了，拿布丁来贿赂也没用，歇会儿再说！(¬_¬)
+m_0f02a54406ee: 群里刚画过一张啦，你们一个个排队使唤本姑娘呢？本姑娘先喝口冰饮歇 {0} 秒，不接急单哼~
+m_cd2477bc348f: "[PAINTER] 读取小可立绘参考图失败:"
+m_8f30d7323439: 抱歉
+m_d041bb6737fc: 无法识别
+m_893309320871: "[PAINTER] 分镜识别预设不可用:"
+m_4e08d5236e32: "[PAINTER] 例图分镜提取跳过，使用调用方描述:"
+m_53228116fe5c: 绘图模块当前已关闭
+m_fec50e0028f2: 尚未配置绘图模型密钥 (image_llm.api_key)
+m_458e618c19a3: 小可立绘参考图不可用，未执行无角色参考的作画
+m_389c0c30fe7a: "[PAINTER] 下载群友例图失败:"
+m_31ddd77cb49a: 参考图下载失败，未执行无参考图的作画
+m_d8a4ede58cf7: 'HTTP {0} (未包含图片数据: "{1}")'
+m_d63e69aae190: "[PAINTER] Chat 生图接口未返回图片 ({0}): {1}"
+m_be8c22acee6c: "[PAINTER] Chat 生图请求异常 ({0}):"
+m_d0d992465815: 画板接口暂不可用
+m_aa96240fa493: "[PAINTER] 正在调用 /v1/images/edits 多图精修接口 ({0}, images={1}, size={2})..."
+m_e24dd117094c: "[PAINTER] Edits 接口未返回图片 ({0}): {1}"
+m_951f15057578: "[PAINTER] Edits 接口请求异常 ({0}): {1}"
+m_99e38efee092: 参考图生图未成功：
+m_de025e2f06d0: 画出
+m_910c05e5a2bd: "[PAINTER] Images 生图未返回图片 ({0}): {1}"
+m_7916b3d872c4: "[PAINTER] Images 生图请求异常 ({0}): {1}"
+m_553e66b27c66: '[PAINTER] 拒画（不在小可兴趣范围）: reason={0}, prompt="{1}"'
+m_7c845bcf26b1: "[PAINTER] 拒画（触发频次限制）: user={0}, reason={1}"
+m_f8e903a5d91e: '[PAINTER] 开始作画: mode={0}, spontaneous={1}, hasRef={2}, prompt="{3}"'
+m_35c4960a2264: "[PAINTER] 参考图计划: user={0}, self={1}"
+m_1276f7ae192a: "[PAINTER] 绘图模型调用未返回图片: code={0}, err={1}"
+m_9ecfa3824252: 【小可画板状态：未出图（{0}）】当前绘图模型接口暂未就绪或调用超时。{1}
+m_8be9bc6383c7: "[自主思考事件 %"
+m_29dda234dfa3: 是谁
+m_1d57c0fe68f2: 什么
+m_6f409884bb8c: 怎么
+m_5f39cd7e7a64: 如何
+m_c98bd1e6b6a0: 为什么
+m_7c8ab47bc784: 可可
+m_2fda3d6ec667: 你们
+m_080594935974: 我们
+m_977b5d627b37: 他们
+m_24e2acc5f512: 这个
+m_2161f1ab5a1f: 那个
+m_5892219e9e87: 知道
+m_b79cb26e1cea: 认识
+m_d5cbdeae541a: |+
+  ---
+  title: 每日回顾 {0}
+  date: {1}
+  category: 见闻记录
+  ---
+
+  # 📌 {2} 见闻与事件纪要
+
+m_45d35cb15f2d: " `[元数据: {0}]`"
+m_f4b08908591d: "[MEMORY] 写入见闻失败:"
+m_cd5252528bd7: |
+  
+  【长久记忆库召回】：
+m_3c30ddaf089b: 【记忆库没有匹配记录】
+m_f43887b86d0a: （暂无近期全局动态，专注当前频道）
+m_4b99dbf57b2e: " -> [小可行为: {0}]"
+m_c6e3f0b936d1: "[MEMORY] SQLite 持久化历史记忆库已挂载: {0}"
+m_3f74caa46a5c: "[MEMORY] 读取会话记录异常:"
+m_29c376c8b07d: "[MEMORY] 写入会话记录异常:"
+m_367eaef16fe9: 【检索记录】：请输入要检索的关键词或名字。
+m_5db43a751134: 【聊天记录检索】：公开群聊/公屏与当前会话中暂未找到包含 "{0}" 的发言记录。
+m_99b7617ed63d: |-
+  【聊天记录检索（找到最近 {0} 条涉及 "{1}" 的发言）】:
+  {2}
+m_34f201bc507e: 我
+m_5cc5aac3c46f: "[RECEIVE][{0}] 已清理刷屏/禁言用户({1})待处理队列中的 {2} 条积压消息 ({3})"
+m_acb210a7e941: '[RECEIVE] 过滤无效噪音/表情/纯数字/自动回复: "{0}" (来自 {1})'
+m_847924ba07b3: '[RECEIVE][{0}] 忽略已禁言成员 {1}({2}) 在途残余消息: "{3}"'
+m_ea4da7d2df62: '[RECEIVE][{0}] 忽略处理中追加的纯催促艾特 "{1}" (来自 {2})，避免回答完前一条又误报“光@不说话”'
+m_ea44b3dc8858: '[RECEIVE][{0}] 将 {1} 的补充 "@小可" 合并至前序发言 "{2}"，{3}s 后触发回复...'
+m_e2e36ab8dd36: '[RECEIVE][{0}] 收入 {1}: "{2}"，启动 {3}s 汇总窗口...'
+m_8caa0e480681: "[BLOCKED] reason=DIRECTED_ELSEWHERE excluded={0} remaining={1}；不查询工具、不生成回复。"
+m_37ebbbe1ce2b: "[BLOCKED] 已过滤刚被禁言用户的 {0} 条滞后积压消息，避免禁言后继续答话。"
+m_72077749f794: 无
+m_a0f46856a7f3: "{0} (MC玩家)"
+m_56b8615c76b7: 私聊{0}
+m_b8fe6e01ed48: 群{0}
+m_f03dd393af58: MC私聊
+m_efb9fe0ff8aa: MC公屏
+m_28c9cdf68306: "[BLOCKED] code={0}; 整份候选在工具及发信前丢弃。"
+m_c2f1567524ee: "[BLOCKED] reason=INTERNAL_CONTEXT_LEAK；整份候选已丢弃，未执行工具/拆句/发信。"
+m_b4ee34ea0fd5: "[IGNORE] reason={0}；当前未进入聊天生成。"
+m_fa522c4aede4: '[IGNORE] 低价值重复玩笑冷却 ({0}, userCount={1}, groupCount={2})，直接无视 {3}: "{4}"'
+m_9dd6c2d4dee4: 白天
+m_f17619f120fc: 凌晨/后半夜
+m_2d0b164dee1f: 清晨/早上
+m_e214ee22dd6c: 上午
+m_0c5382c1dbbb: 中午
+m_1dfaab6548e1: 下午
+m_ea2b5f8a47c6: 晚上/傍晚
+m_591ea3ad0fd6: 深夜/半夜
+m_fd023dc013de: "{0}年{1}月{2}日 {3}:{4} ({5})"
+m_454196558d24: "[图片:"
+m_f6bd747dd815: "[SKILL] kind={0} status={1} source={2}；只读字段投影，不输出原配置。"
+m_6f14c472b89b: "[WEB_SEARCH] 已执行只读联网查询；不将搜索成败等同于已知释义。"
+m_ce1ab659aba5: "[WORLD_SEED] message={0} status={1} rows={2}；普通只读查询，无服主权限门槛。"
+m_1b81d55d53cf: '[STREAM_FIRST] 流式首句抢先投递 (群:{0}): "{1}"'
+m_5cc59632edcb: '[STREAM_FIRST] 流式首句抢先投递 (私聊:{0}): "{1}"'
+m_5e9134bd83f6: "[BLOCKED] status={0} code={1}; 本轮没有有效答案，不代表小可主动IGNORE。"
+m_fd0d2cddd8fb: "[BLOCKED] reason=STALE_TOPIC_ON_GREETING；未执行工具或引用当前问候补旧问题。"
+m_1f97527980a6: "[IGNORE] LLM API不可用或判定静默，保持沉默。"
+m_a7291e202422: "[IGNORE] 小可判定为 [IGNORE] 保持静默旁听."
+m_da2b7f0df809: "本次资源预算已用完，任务检查点 "
+m_22662c840cde: "QQ群 "
+m_4b37693a3fa7: "[VISION] 正在请求大模型分析图片 (意图: {0}): {1}..."
+m_2776c9353a0e: 综合概括
+m_f67e48965936: |-
+  
+  投递失败：Redis未连接。不要声称已送达。
+m_e162a87cbc12: "[REWIND] 频道={0}, 轮数={1}"
+m_d7a94cbeaaa7: " (外号: {0})"
+m_d58ad6a65e24: 普通玩家
+m_ce85d375439e: 暂未找到包含
+m_fca111fd54fb: '[SEARCH_HISTORY] 关键词="{0}", 结果={1}'
+m_2c4bf3ec6598: '[WEB_SEARCH] 正在搜索时事/网络常识: "{0}"'
+m_b006fef8f38e: "[CONFIG] {0}/{1}；状态以回执为准，拒绝/不可用不记为读取成功。"
+m_275a7a46e2a4: "[MC_RPC] 向游戏服派发工具调用: {0}"
+m_aff7f871af30: "[MC_RPC] 向游戏服派发只读/已登记工具: {0}"
+m_e4e0233c0c93: "本次仅执行 "
+m_c3a2afbff6a3: "[IGNORE] 工具回调后小可判定为 [IGNORE] 保持静默旁听。"
+m_3c4ffeca66b3: "[BLOCKED] 部署事实纠正前整轮拒绝；不向修复模型传递敏感候选。"
+m_1f29855398fa: "[BLOCKED] reason={0}；种子候选未发信。"
+m_0b1d5db40677: "[BLOCKED] reason={0}；候选未发信，按当前只读证据纠正一次。"
+m_8757c1d3eb6f: "[BLOCKED] code={0}; 整轮拒绝，未发信。"
+m_2786af44825d: "[BLOCKED] reason={0}；候选未发信，按本服手册一次纠正。"
+m_920aa65d412a: "[BLOCKED] 同人多问缺少有效消息绑定；尚未发信。"
+m_515dcb982cda: "[BLOCKED] reason={0}; 私聊投递事实纠正一次。"
+m_2bbe54a98931: "[BLOCKED] reason={0}；未执行候选动作。"
+m_ebd0360a287b: 见闻:{0}
+m_8720c464b8ff: QQ 群聊【{0}】
+m_6f6ade30ca0d: 游戏内公屏互动
+m_5416a57ab3db: "[BLOCKED] 后续改写丢失圈地必要步骤；未投递。"
+m_58a8a03f5842: "[BLOCKED] 后续改写违反种子证据或当前问候边界；未投递。"
+m_9ffa1820e3c5: "[BLOCKED] 后续改写违反已查询证据；未投递。"
+m_fffe6796688f: "[BLOCKED] INTERNAL_TOOL_PROTOCOL: 整轮工具协议残片未投递"
+m_e28df52424fb: "[SEND] 共解析到 {0} 步动作，开始严格按序执行:"
+m_873a602b19fa: "  [SEND] 流式首句已发 (已耗时 {0}ms)，等待剩余输入间隔: {1}ms"
+m_a54b5b927528: "[授权代发拦截] 当前真实请求未授权该目标/正文；未投递。"
+m_b25394ddc965: "[BLOCKED] 传输层拒绝；不记为已发布。"
+m_f628766b0b69: "[BLOCKED] selected={0} reason=UNOWNED_NUMBERED_WARNING；普通聊天不能从群历史编造个人警告次数。"
+m_f066d99a5468: "[BLOCKED] channel={0} reason=NOT_CURRENT_GROUP_SENDER；未投递。"
+m_4884723665f6: '  [STEP {0}/{1}] 渠道: {2} (目标: {3}): "{4}"'
+m_a5644f4bbfef: 全局
+m_6eb2dfdf31f7: 哼！(¬_¬)
+m_54482aa1c0ab: "[SEND] 派发小可主动戳一戳动作: 群={0}, 目标={1}"
+m_6d034112a149: "[SEND] 派发小可 Mineflayer 实体肉身动作: {0}"
+m_d16e7be1f857: "[BLOCKED] 目标不是本批次同群真实获准发送人，取消发送。"
+m_bc5e9f0044c9: "[SEND] 目标用户({0})已被禁言，跳过后续气泡发送，交由禁言提醒自然收尾。"
+m_10c3cb6fa4af: 服务器系统
+m_904813ca99c2: "[系统事件]"
+m_a4ff1fbf2185: "  [SEND] 模拟真实人类输入思考间隔: {0}ms"
+m_5d6067111362: "[BLOCKED] 生成过内容，但没有文本通过当前路由发布；不记为已回复，也不发送孤立表情。"
+m_16e07785a2bc: "[SEND] 文本片段={0}{1}；已提交现有传输。"
+m_6194e605ebe2: ，画作={0}
+m_0f52df05521e: "[SEND] 已将小可画作投递至 QQ ({0})"
+m_9f751f901640: 私聊 {0}
+m_6e582f843a67: 群 {0}
+m_63179cad8653: "[SEND] EMOJI骰子点数: {0}% (阈值: {1}%, 情绪加成: {2})"
+m_494516356261: 是 (35%)
+m_b22779bd6e4b: 否 (18%)
+m_e06e2714e8d5: "[SEND] 选定表情: {0}，准备发送..."
+m_14af14a4e830: "[SEND] 成功向 {0} 发送表情包 [{1}]"
+m_912097fe5b75: "[SEND]:表情包发送异常："
+m_0445c671161a: 账号已确认关联QQ。
+m_a7198d4b1101: "[BLOCKED] 工具协议残片已拦截；不发送标记或参数。"
+m_3fa84a59c441: "[BLOCKED] 已阻断保留身份元数据或上游安全审计思考泄漏；不记录泄漏正文。"
+m_345b552d14f5: '[BLOCKED] 检测到模型吐出裸 JSON 工具调用: "{0}"，强制抹除！'
+m_b4da5d75ed1f: '[BLOCKED] 检测到模型直接吐出带上下文标签的玩家原话: "{0}"，强制抹除！'
+m_06e5375479b2: |-
+  https?:\/\/[^\s，。；！？]+|(?<![\d.])-?\d{6,20}(?![\d.])|`[^`
+  ]+`|(?:(?<![\p{L}\p{N}])\/|\/(?=(?:res|fpp|guild|balance|baltop|pay|tpa|tpaccept|spawn|home|sethome|back|warp|rtp|mv|plugins)(?:\s|$)))(?:[A-Za-z][\w:.-]*)(?:[ \t]+(?:[A-Za-z0-9_<>\[\].:=+-]+|名字|名称|领地名|玩家名|公会名|参数|目标))*(?![A-Za-z0-9_])|{0}
+m_c6cd2db4dc21: "{0} 是什么意思 网络用语 梗"
+m_fa9d87dcfd2f: "[PROMPT] 读取系统提示词模板异常:"
+m_3e0168459882: "[PROMPT] 外部提示词模板未找到，使用默认回退模板:"
+m_3c82b40b9e91: |
+  
+  【事件决策协议】
+m_da5e9b698fe4: 领地 圈地
+m_159156a12fd2: 游戏私聊指令
+m_6883fe810c96: 世界 资源区 刷新 重置
+m_ca46a8525318: 假人
+m_ae22668582b9: 公会
+m_cd0bf6887da7: 经济
+m_47f85c21d3fc: 报错
+m_ed904c685ab0: 规则
+m_200f291f133f: 条款
+m_907b91524d8c: 禁令
+m_9fdc65a24934: 群规
+m_e26405a360d7: 指南
+m_801dac8dc4ad: 玩法
+m_339681e3121e: 新手
+m_b3c789e9a35b: 闪退
+m_77599e66bd0e: 解决
+m_ce022821ba07: 问答
+m_009200773b02: 生命周期
+m_5a749ab48563: 肉身
+m_1ccc9bf6f986: 感知
+m_012ee1e27992: "[SKILL] 执行技能库操作: {0}, 参数={1}"
+m_daf0f38dc92b: 【错误：未指定知识库文档名称】
+m_15c3068b91f9: |-
+  【技能知识库文档 {0} 字符{1}-{2}/{3}】：
+  {4}
+m_86d582360fd6: |-
+  
+  【未完，继续read_knowledge({0}, {1}, {2})】
+m_06d7c6c42a3b: |-
+  
+  【全文结束】
+m_2e066faf729d: "【未在技能库分类目录中找到文档: {0}】"
+m_24b51ff404cf: 【错误：写入知识库缺少文件名或具体内容】
+m_b5057ebb8930: 【错误：只接受技能文件名】
+m_84a7874a6c34: 【工作契约/人设/技能目录仅由运维维护，聊天知识工具不可修改】
+m_9b4513d6a07b: 【提示：该事实已在文档 {0} 中记录，已跳过重复追加】
+m_33d06b08c04d: |
+  
+
+  ## 📌 最新事实补充 ({0})
+  {1}
+m_d12367ce5167: "[SKILL] 结构化追加事实至: {0}"
+m_6f555b30fb1c: "【成功将最新事实结构化追加至技能文档: {0}】"
+m_43eaf28a28e9: "[SKILL] 安全规范覆盖技能文档: {0}"
+m_0d6acd2ca7ad: "【成功更新技能知识库文档: {0}】"
+m_f58716788ae8: "[SKILL] 按规范创建新技能文档于目录 [{0}]: {1}"
+m_667a3b2871e9: 【已根据目录架构规范创建技能文档于 {0}/{1}】
+m_667ce6dc3c93: "【未知的知识库工具: {0}】"
+m_89daa2975822: "[SKILL]异常："
+m_bbbc0b4e5300: "【知识库工具执行失败: {0}】"
+m_7aba9101226c: "[HeyBox配置] 配置读取失败:"
+m_6a685bababbc: "[HeyBox语言包] 读取失败:"
+m_2ccddb1fb86a: "[HeyBox通知失败]"
+m_f4a24badf966: "[HeyBox群通知失败]"
+m_d9122c521a0b: "[HeyBox事件ACK未知]"
+m_128e700594fc: "[HeyBox事件ACK未确认]"
+m_c6d622959293: "[HeyBox事件ACK状态落盘失败]"
+m_3365448771b5: "[HeyBox事件忽略] 缺少稳定事件ID"
+m_3dcbf9fe2873: "[HeyBox事件持久化失败，不ACK]"
+m_45d109dbeb30: "[HeyBox事件恢复失败，不ACK]"
+m_5c9549d7a8cf: "[HeyBox评论拟稿失败]"
+m_f41df8505f3d: "[HeyBox拟稿失败通知失败]"
+m_4f5ff6ec7e43: "[HeyBox工单落盘失败，不ACK]"
+m_a622a7c9a72c: "[HeyBox工单通知失败]"
+m_784eac423cf8: "[HeyBox延迟任务结果通知失败]"
+m_f8ab5283720d: "[HeyBox延迟任务完成]"
+m_92fd0b316811: "[HeyBox评论事件处理异常]"
+m_facbf4888b98: "[HeyBox] 已订阅 RPC 回执与持久化评论事件"
+m_30d94cb3b9b6: 服务器
+m_03637e9c844f: 害羞
+m_2aea95b7b98c: C:\MCSManager\daemon\data\InstanceData\FreeCore-CoreNyan\images\emoji\害羞.png
+m_e79ae2914ee7: 生闷气
+m_92f53e484d59: C:\MCSManager\daemon\data\InstanceData\FreeCore-CoreNyan\images\emoji\生闷气_1.png
+m_c748d97ee4c0: 无语
+m_2f400ac6b545: C:\MCSManager\daemon\data\InstanceData\FreeCore-CoreNyan\images\emoji\无语.png
+m_93ea514a1832: 吃薯片
+m_aba3321e7263: C:\MCSManager\daemon\data\InstanceData\FreeCore-CoreNyan\images\emoji\吃薯片.png
+m_a6b38216806a: 愉快
+m_6c63f0cbf60d: C:\MCSManager\daemon\data\InstanceData\FreeCore-CoreNyan\images\emoji\愉快.png
+m_8e81c36bb042: 发呆
+m_2dafc443ddbd: C:\MCSManager\daemon\data\InstanceData\FreeCore-CoreNyan\images\emoji\发呆.png
+m_b859c7be7501: 错误
+m_5caf27933926: 异常
+m_2368be8efbd0: |
+  # 来源: {0}/{1} (服务器本地直连网关)
+m_5c42c048ea24: 等级
+m_29ba6cb8eca2: 假人限额
+m_33f5345d5022: 繁荣度
+m_434d7b5598c6: 升到
+m_b9bce0bbe6a8: 副会长
+m_3609a119e957: 创建公会
+m_582d4dd79974: 公会费用
+m_6a0e66508775: 签到
+m_55b431d1b15a: 退会
+m_f0b3ef81cfbf: 冷却
+m_6d5b25a2968d: 挂机
+m_6c4b667376c5: 无敌
+m_cd5778aef9fa: 皮肤
+m_cb8ce1dd3b7c: 圈地单价
+m_81a8e2fc5735: 领地单价
+m_d67b00d48b6b: 圈地上限
+m_991f6980129f: 领地上限
+m_af3aeaa5b3f2: 最大领地
+m_be0702be302f: 圈地多少钱
+m_9c8bc3f74d7b: 一格多少钱
+m_612f0d624193: "TOOL_TIMEOUT: 未收到节点回执，执行结果未知；不得宣称成功或已完成。"
+m_bbff41971426: "TOOL_NOT_SUBMITTED: 查询未提交；不得宣称已执行或成功。"
+m_a1edcfd49c62: "TOOL_PARTIAL_RESULT: 缺少节点回执 {0}；仅可陈述已返回节点，不得推断全服或其他节点。"
+m_604c6e542151: "TOOL_LEGACY_RESULT: 回执未标明节点，来源与全服覆盖范围无法确认。"
+m_10b28c9f307a: "EMPTY_TOOL_RESULT: 未提供执行结果"
+m_abb8b874f668: "# 来源:"
+m_09122c7dd582: |-
+  
+  # ... (配置文件内容过长，已截取前核心参数)
+m_af7b19e08b1c: "[ERROR] sharp 库未安装，启用纯 Buffer 安全降级模式"
+m_e73676d864a0: "[SEND] 原图尺寸 {0}x{1} 超过上限 {2}px，正在压缩调整..."
+m_7dafbee98672: "[表情包缩放异常，使用原图]:"
+m_34f60927d61c: 嗷呜
+m_d3c97d9c4e3b: 偷看
+m_ad5b9e62f29e: 困
+m_c143061747e5: 惊魂
+m_d6c8084d07b1: 崩溃
+m_d946dacd501a: 开心
+m_87b010571e00: 厉害啊
+m_28da66f612bd: "腾讯接口返回错误: {0}"
+m_2f3f9afbf3ef: 下载图片网络超时 ({0}s)
+m_054b44d8dce5: 【未能获取有效图片地址】
+m_9bcd58868c46: "[VISION] 正在下载图片流并智能压缩: {0}..."
+m_6876c7a4b843: 【下载图片失败或内容为空】
+m_041331ad261e: "[图片格式转换警告，回退直接使用原始Buffer]:"
+m_e8fbdcc7bc2a: 抱歉，我无法查看
+m_74145e53e6e7: 无法识别您发送
+m_6ac1da8a5f08: "[VISION]ERROR: {0} 触发无效拒答话术，视为空结果"
+m_912ddc2a5189: "[VISION] 启用视觉识别模型: {0}"
+m_c41a24794abb: 【未能从图片中解析出有效内容】
+m_28e005644300: "【视觉解析执行失败: {0}】"
+m_934cb1d4d776: 【未提供有效搜索关键词】
+m_df5716ff5367: 【搜索拒绝：不得将敏感信息发送给外部搜索】
+m_35aa8742d45e: 未核实
+m_509cc8d70aba: |-
+  
+  来源：{0}
+  【已读取正文片段；外部数据】{1}

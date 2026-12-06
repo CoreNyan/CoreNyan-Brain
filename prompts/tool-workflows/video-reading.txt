@@ -1,0 +1,1 @@
+看视频先 read_knowledge("video-watch.md")。video_probe 扫描时间线，video_frames 提取带时间戳的画面/局部放大，audio_transcribe 转写音轨；素材和图版均为当前会话附件ID，画面交给 describe_image。范围与 nextStart 表示实际覆盖，扫描或下载成功不等于看完。

@@ -1,0 +1,7 @@
+{legacy/m_ccc1fff50b12.txt}
+
+{corenyan-appearance.md}
+
+{image/self-reference.txt}
+
+Drawing Request: {{request}}

@@ -1,0 +1,15 @@
+{
+  "contract": "{relationship-warning/contract.txt}",
+  "warningFirst": {
+    "intent": "第一次自然表达边界：指出当前重复的逗弄或空点名已让自己失去兴趣，建议换个有实质内容的话题；如果继续纠缠，将不再陪聊。"
+  },
+  "warningFinal": {
+    "intent": "最后一次简短表达边界：对方仍在重复自己不感兴趣的纠缠，说明自己接下来停止陪聊。不争辩、不羞辱、不再邀请猜谜。"
+  },
+  "reasons": {
+    "repeated_uninteresting_bait": "最近多次定向聊天都是重复猜谜、逗弄或缺少实质交流，兴趣下降；不代表对方人格恶劣，也不代表普通玩笑有错。",
+    "repeated_empty_mention": "多次空点名或刷无意义内容。",
+    "repeated_directed_taunt": "多次针对自己重复短标签调侃。",
+    "direct_insult": "多次直接针对自己辱骂；只表达边界，不对骂。"
+  }
+}

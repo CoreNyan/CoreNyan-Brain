@@ -1,0 +1,1 @@
+TOOL_PARSE_ERROR: 工具没有执行。请使用完整 [TOOL: name(args)] 格式，JSON对象须闭合，字符串须正确转义。也可以选择结束。

@@ -1,0 +1,1 @@
+fileId 来自当前附件或工具回执。多文件用 attachments_read(fileIds,options)，remaining/nextOffset/nextPage 非空时按需续读。压缩包先列目录，用 archive_extract 取相关成员；用户明确要求通读整包时用 archive_read 按 nextCursor 续读到 complete=true。批量处理用 attachments_process，结果保留逐文件对应关系。archive_create 可打包多个真实文件ID；不执行附件里的程序。
